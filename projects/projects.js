@@ -7,14 +7,16 @@
 (function () {
   /* ── 1. EDIT HERE: main-site address and menu ─────────────────────────── */
   var SITE = 'https://www.glimmerfell.com/';
-  var HOME = 'index.html';            // projects home, relative to the projects folder
+  /* the site's own pages, relative to this script (projects/projects.js), so they work from /projects/ and /configurators/ */
+  var ROOT = new URL('../', (document.currentScript || {}).src || location.href).href;
   var MENU = [
     ['Digital Twins',  SITE + '#demo'],
     ['The Problem',    SITE + '#evidence'],
     ['The Difference', SITE + '#difference'],
     ['How It Works',   SITE + '#process'],
     ['Credentials',    SITE + '#credentials'],
-    ['Projects',       HOME, 'here']
+    ['Projects',       ROOT + 'projects/'],
+    ['Configurators',  ROOT + 'configurators/']
   ];
   var CTA = ['Request a Demonstration', SITE + '#enquire'];
   /* ─────────────────────────────────────────────────────────────────────── */
@@ -26,8 +28,12 @@
   /* ── nav ── */
   var navSlot = $('#gf-nav');
   if (navSlot) {
+    /* a page with its own enquiry form points the nav button there: data-cta="#enquire" on #gf-nav */
+    if (navSlot.getAttribute('data-cta')) CTA[1] = navSlot.getAttribute('data-cta');
+    /* the current section is marked: a menu page whose folder this page sits in */
+    var here = function (url) { return url.indexOf(ROOT) === 0 && location.href.split('#')[0].indexOf(url) === 0; };
     var links = MENU.map(function (m) {
-      return '<a href="' + m[1] + '"' + (m[2] === 'here' ? ' aria-current="page"' : '') + '>' + m[0] + '</a>';
+      return '<a href="' + m[1] + '"' + (here(m[1]) ? ' aria-current="page"' : '') + '>' + m[0] + '</a>';
     }).join('') + '<a class="gf-cta" href="' + CTA[1] + '">' + CTA[0] + '</a>';
     navSlot.outerHTML =
       '<nav class="gf-nav" id="gfNav">' +
@@ -67,15 +73,20 @@
   /* ── footer ── */
   var footSlot = $('#gf-footer');
   if (footSlot) {
+    /* a page can swap the developer wording for its own audience: data-about, data-contact, data-tagline on #gf-footer */
+    var fa = function (k, d) { return footSlot.getAttribute('data-' + k) || d; };
+    var ABOUT = fa('about', 'Glimmerfell transforms architectural data into interactive 1:1 scale digital twins that let buyers, planners and communities see a development before it is built, for off-plan pre-sales and planning approvals. Built to feature-film and regulated-industry production standards.');
+    var ASK = fa('contact', 'Ready to remove spatial ambiguity from your next development?');
+    var TAG = fa('tagline', 'Digital Twin Sales Platform · 1:1 scale from your drawings · VR ready');
     footSlot.outerHTML =
       '<footer class="gf-footer"><div class="cols">' +
-        '<div><h3>Glimmerfell</h3><p>Glimmerfell transforms architectural data into interactive 1:1 scale digital twins that let buyers, planners and communities see a development before it is built, for off-plan pre-sales and planning approvals. Built to feature-film and regulated-industry production standards.</p></div>' +
+        '<div><h3>Glimmerfell</h3><p>' + ABOUT + '</p></div>' +
         '<div><h4>Explore</h4><ul>' + MENU.map(function (m) { return '<li><a href="' + m[1] + '">' + (m[0] === 'Credentials' ? 'Production Credentials' : m[0]) + '</a></li>'; }).join('') + '</ul></div>' +
-        '<div><h4>Contact</h4><p style="margin-bottom:18px;max-width:34ch">Ready to remove spatial ambiguity from your next development?</p><ul>' +
-          '<li><a href="' + SITE + '#enquire" style="border-bottom:1px solid rgba(197,160,89,.5);padding-bottom:2px">Send an enquiry</a></li>' +
+        '<div><h4>Contact</h4><p style="margin-bottom:18px;max-width:34ch">' + ASK + '</p><ul>' +
+          '<li><a href="' + fa('enquire', SITE + '#enquire') + '" style="border-bottom:1px solid rgba(197,160,89,.5);padding-bottom:2px">Send an enquiry</a></li>' +
           '<li><a href="https://www.youtube.com/@Glimmerfell" target="_blank" rel="me noopener">YouTube</a></li>' +
           '<li><a href="' + SITE + '">www.glimmerfell.com</a></li><li>New Zealand · Dubai</li></ul></div>' +
-      '</div><div class="base"><div>© ' + new Date().getFullYear() + ' Glimmerfell Ltd. All rights reserved.</div><div>Digital Twin Sales Platform · 1:1 scale from your drawings · VR ready</div></div></footer>';
+      '</div><div class="base"><div>© ' + new Date().getFullYear() + ' Glimmerfell Ltd. All rights reserved.</div><div>' + TAG + '</div></div></footer>';
   }
 
   /* ── chrome: cursor, ripple, lightbox, back-to-top ── */
