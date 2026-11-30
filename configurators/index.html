@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Configurator &amp; Virtual Showroom | Glimmerfell</title>
+<meta name="description" content="Interactive 3D product configurators and virtual showrooms for kitchens, bathrooms, flooring and interiors. Embedded on your website, in your showroom, or shared with a link.">
+<link rel="canonical" href="https://www.glimmerfell.com/configurators/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Glimmerfell Product Configurator &amp; Virtual Showroom">
+<meta property="og:description" content="Let your customers build their kitchen, bathroom or room from your range, in 3D, on your website.">
+<meta property="og:image" content="https://www.glimmerfell.com/assets/configurator-preview.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="A furnished apartment kitchen and living room in the Glimmerfell product configurator">
+<meta property="og:url" content="https://www.glimmerfell.com/configurators/">
+<meta property="og:site_name" content="Glimmerfell">
+<meta property="og:locale" content="en_NZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="https://www.glimmerfell.com/assets/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../projects/projects.css">
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@graph": [
+  { "@type": "WebPage", "@id": "https://www.glimmerfell.com/configurators/#page",
+    "url": "https://www.glimmerfell.com/configurators/",
+    "name": "Product Configurator & Virtual Showroom | Glimmerfell",
+    "description": "Interactive 3D product configurators and virtual showrooms for kitchens, bathrooms, flooring and interiors. Embedded on your website, in your showroom, or shared with a link.",
+    "inLanguage": "en-NZ",
+    "publisher": { "@id": "https://www.glimmerfell.com/#org" },
+    "breadcrumb": { "@id": "https://www.glimmerfell.com/configurators/#breadcrumb" },
+    "mainEntity": { "@id": "https://www.glimmerfell.com/configurators/#service" } },
+  { "@type": "BreadcrumbList", "@id": "https://www.glimmerfell.com/configurators/#breadcrumb", "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.glimmerfell.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Configurators", "item": "https://www.glimmerfell.com/configurators/" }
+  ] },
+  { "@type": "Service", "@id": "https://www.glimmerfell.com/configurators/#service",
+    "name": "Product Configurator & Virtual Showroom",
+    "serviceType": "3D product configurator",
+    "provider": { "@id": "https://www.glimmerfell.com/#org" },
+    "description": "Interactive 3D product configurators for kitchens, bathrooms, flooring and tiles, curtains and blinds, furniture and interior design, embedded on the business's own website, run in its showroom, or shared with customers as links.",
+    "audience": { "@type": "BusinessAudience", "name": "Kitchen, bathroom, flooring, window furnishing and furniture businesses, and interior designers" } },
+  { "@type": "Organization", "@id": "https://www.glimmerfell.com/#org",
+    "name": "Glimmerfell", "url": "https://www.glimmerfell.com/",
+    "logo": "https://www.glimmerfell.com/assets/logo.png",
+    "sameAs": ["https://www.youtube.com/@Glimmerfell"] }
+] }
+</script>
+<style>
+  /* page styles; tokens, nav, footer, cursor and reveal come from ../projects/projects.css */
+  section[id] { scroll-margin-top: 90px; }
+  .cf-crumbs { background: var(--paper); border-bottom: 1px solid var(--line); padding: 12px var(--pad); font-size: .7rem; font-weight: 800;
+    letter-spacing: 1.6px; text-transform: uppercase; color: var(--stone); }
+  .cf-crumbs .wrap { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .cf-crumbs a { color: var(--muted); }
+  .cf-crumbs a:hover { color: var(--gold); }
+  .cf-crumbs .sep { color: var(--gold); }
+  .cf-crumbs [aria-current] { color: var(--ink); }
+
+  /* hero */
+  .cf-hero { position: relative; overflow: hidden; background: var(--night); color: #fff; display: flex; align-items: center;
+    min-height: clamp(520px, 78vh, 820px); padding: clamp(72px, 10vw, 120px) var(--pad) clamp(56px, 8vw, 96px); }
+  .cf-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .cf-hero::before { content: ''; position: absolute; inset: 0; z-index: 1;
+    background: linear-gradient(90deg, rgba(18,16,14,.9) 0%, rgba(18,16,14,.72) 42%, rgba(18,16,14,.18) 100%); }
+  .cf-hero .wrap { position: relative; z-index: 2; width: 100%; }
+  .cf-hero h1 { color: #fff; font-size: clamp(2.4rem, 6vw, 4.4rem); letter-spacing: -.02em; line-height: 1.05; margin: 0 0 18px; max-width: 15ch; text-wrap: balance; }
+  .cf-hero h2 { color: #e9e4dc; font-family: var(--serif); font-weight: 400; font-style: italic; font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+    line-height: 1.35; margin: 0 0 30px; max-width: 34ch; text-wrap: pretty; }
+  .cf-hero .rule { margin-bottom: 34px; }
+  .cf-ctas { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: center; }
+  .cf-link { color: #fff; font-size: .8rem; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase;
+    border-bottom: 2px solid var(--gold); padding-bottom: 4px; }
+  .cf-link:hover { color: var(--gold); }
+  @media (max-width: 700px) { .cf-hero::before { background: linear-gradient(180deg, rgba(18,16,14,.55) 0%, rgba(18,16,14,.88) 60%); } }
+
+  /* live demo */
+  .cf-demo { background: var(--sand); border-bottom: 1px solid var(--line); padding: clamp(56px, 8vw, 96px) var(--pad); }
+  .cf-head { max-width: 760px; margin: 0 0 clamp(28px, 4vw, 40px); }
+  .cf-head h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1.15; letter-spacing: -.01em; margin: 0 0 14px; text-wrap: balance; }
+  .cf-head p { color: var(--muted); font-size: 1.05rem; margin: 0; max-width: 60ch; text-wrap: pretty; }
+  .cf-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--night); border-radius: 4px; overflow: hidden;
+    box-shadow: 0 22px 50px rgba(0,0,0,.18); cursor: pointer; }
+  .cf-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease), opacity .4s ease; }
+  .cf-frame:hover img { transform: scale(1.03); }
+  .cf-frame::after { content: ''; position: absolute; inset: 0; background: rgba(18,16,14,.28); pointer-events: none; transition: background .4s ease; }
+  .cf-frame:hover::after { background: rgba(18,16,14,.16); }
+  .cf-load { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; font: inherit; font-size: .9rem; font-weight: 800;
+    letter-spacing: 1.4px; text-transform: uppercase; color: #fff; background: var(--gold); border: 0; border-radius: 2px; padding: 18px 34px;
+    cursor: pointer; box-shadow: 0 12px 30px rgba(0,0,0,.3); transition: background .3s ease; white-space: nowrap; }
+  .cf-load:hover { background: var(--ink); }
+  .cf-frame.is-live { cursor: auto; }
+  .cf-frame.is-live::after, .cf-frame.is-live .cf-load, .cf-frame.is-live img { display: none; }
+  .cf-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
+  .cf-under { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; justify-content: space-between; margin-top: 16px; }
+  .cf-cap { margin: 0; color: var(--grey); font-size: .9rem; line-height: 1.55; padding-left: 14px; border-left: 2px solid var(--gold); max-width: 70ch; }
+  .cf-full { color: var(--ink); font-size: .74rem; font-weight: 800; letter-spacing: 1.6px; text-transform: uppercase; border-bottom: 2px solid var(--gold); padding-bottom: 3px; white-space: nowrap; }
+  .cf-full:hover { color: var(--gold); }
+  @media (max-width: 700px) { .cf-frame { aspect-ratio: auto; height: min(78vh, 640px); } }
+
+  /* who it is for */
+  .cf-for { max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) var(--pad); }
+  .cf-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+  .cf-card { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); padding: 26px 26px 22px;
+    cursor: pointer; transition: transform .5s var(--ease), box-shadow .5s var(--ease), border-color .4s ease; }
+  .cf-card:hover { transform: translateY(-5px); box-shadow: 0 18px 38px rgba(0,0,0,.08); border-color: #e4dac6; }
+  .cf-card .sq { color: var(--gold); font-size: .72rem; display: block; margin-bottom: 12px; }
+  .cf-card h3 { font-size: 1.3rem; line-height: 1.25; margin: 0 0 10px; }
+  .cf-card p { color: var(--muted); font-size: .97rem; margin: 0 0 18px; text-wrap: pretty; }
+  .cf-card .go { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: baseline; }
+  .cf-card .go a { color: var(--ink); font-size: .72rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;
+    border-bottom: 2px solid var(--gold); padding-bottom: 3px; }
+  .cf-card .go a.alt { border-bottom-color: var(--line); color: var(--muted); }
+  .cf-card .go a:hover { color: var(--gold); }
+
+  /* three ways */
+  .cf-ways { background: var(--sand); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: clamp(56px, 9vw, 96px) var(--pad); }
+  .cf-ways ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: clamp(22px, 3vw, 40px); }
+  .cf-ways li { border-top: 3px solid var(--gold); padding-top: 22px; }
+  .cf-ways h3 { font-size: 1.35rem; margin: 0 0 10px; }
+  .cf-ways h3::before { content: '▸'; color: var(--gold); margin-right: 10px; font-size: .9em; }
+  .cf-ways p { color: var(--muted); font-size: 1rem; margin: 0; text-wrap: pretty; }
+
+  /* how it works (same pattern as the home page) */
+  .cf-process { background: var(--night); color: #fff; border-top: 1px solid #211d19; }
+  .cf-process .inner { max-width: 1200px; margin: 0 auto; padding: clamp(56px, 9vw, 96px) var(--pad); }
+  .cf-process .top { text-align: center; max-width: 720px; margin: 0 auto clamp(38px, 5.5vw, 56px); }
+  .cf-process .top h2 { color: #fff; font-size: clamp(2rem, 4.4vw, 2.8rem); letter-spacing: -.01em; margin: 0; }
+  .cf-steps { display: grid; grid-template-columns: 1fr; gap: 1px; background: #211d19; border: 1px solid #211d19; }
+  .cf-step { background: #131315; padding: clamp(28px, 3.6vw, 42px); transition: opacity .8s var(--ease), transform .8s var(--ease), background .4s ease; }
+  .cf-step:hover { background: #17171a; }
+  .cf-step .num { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(197,160,89,.55);
+    background: rgba(197,160,89,.10); color: var(--gold); font-family: var(--serif); font-size: 1.25rem; margin-bottom: 24px; }
+  .cf-step h3 { color: #fff; font-size: clamp(1.15rem, 2vw, 1.38rem); line-height: 1.25; letter-spacing: -.01em; margin: 0 0 14px; text-wrap: balance; }
+  .cf-step p { color: var(--stone); font-size: .98rem; margin: 0; text-wrap: pretty; }
+
+  /* credentials strip (home page credits marquee) */
+  @keyframes gf-marquee { from { transform: translate3d(0,0,0); } to { transform: translate3d(-50%,0,0); } }
+  .cf-cred { background: var(--night); color: #fff; border-top: 1px solid #211d19; }
+  .cf-cred .inner { max-width: 1200px; margin: 0 auto; padding: clamp(48px, 7vw, 80px) var(--pad); }
+  .cf-cred .label { margin: 0 0 16px; color: var(--grey); font-size: .68rem; font-weight: 800; letter-spacing: 2.4px; text-transform: uppercase; }
+  .cf-marquee { overflow: hidden; padding-bottom: 28px; border-bottom: 1px solid #211d19;
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+  .cf-marquee .track { display: flex; width: max-content; animation: gf-marquee 38s linear infinite; will-change: transform; }
+  .cf-marquee .track:hover { animation-play-state: paused; }
+  .cf-marquee .row { display: flex; align-items: center; gap: 44px; padding-right: 44px; color: rgba(255,255,255,.85); font-family: var(--serif);
+    font-size: clamp(1.05rem, 2vw, 1.4rem); letter-spacing: 3px; text-transform: uppercase; white-space: nowrap; }
+  .cf-marquee .row i { color: var(--gold); font-size: .5em; font-style: normal; }
+  .cf-cred .line { font-family: var(--serif); font-size: clamp(1.3rem, 2.6vw, 1.8rem); line-height: 1.35; color: #fff; margin: 28px 0 14px; max-width: 46ch; text-wrap: pretty; }
+  .cf-cred .small { color: var(--grey); font-size: .85rem; margin: 0; text-wrap: pretty; }
+
+  /* enquiry (same form as the home page) */
+  #enquire { padding: clamp(60px, 10vw, 100px) var(--pad); background: var(--sand); border-top: 1px solid var(--line); }
+  #enquire .grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: clamp(32px, 5vw, 64px); align-items: start; }
+  #enquire h2 { font-size: clamp(2rem, 4.4vw, 2.8rem); letter-spacing: -.01em; line-height: 1.15; margin-bottom: 20px; text-wrap: balance; }
+  #enquire .intro p { margin: 0 0 16px; color: var(--muted); font-size: 1.02rem; max-width: 46ch; text-wrap: pretty; }
+  #enquire .box { background: #fff; border: 1px solid var(--line); border-radius: 2px; padding: clamp(24px, 4vw, 40px); }
+  .gf-field { display: block; width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; color: var(--ink); background: #fff; border: 1px solid #d9d1c4;
+    border-radius: 2px; padding: 13px 14px; transition: border-color .2s ease, box-shadow .2s ease; }
+  select.gf-field { appearance: none; -webkit-appearance: none; padding-right: 40px;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23c5a059' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 16px center; }
+  .gf-field:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(197,160,89,.22); }
+  .gf-label { display: block; color: var(--muted); font-size: .68rem; font-weight: 800; letter-spacing: 1.8px; text-transform: uppercase; margin-bottom: 8px; }
+  .gf-label .opt { color: var(--stone); font-weight: 600; letter-spacing: 1px; text-transform: none; }
+  .gf-send { font: inherit; font-size: .95rem; font-weight: 800; letter-spacing: 1px; color: #fff; background: var(--gold); border: 0; border-radius: 2px;
+    padding: 18px 40px; cursor: pointer; transition: background .3s ease; }
+  .gf-send:hover { background: var(--ink); }
+  .gf-send:disabled { opacity: .6; cursor: wait; }
+  #enquire [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="gf-nav" data-cta="#enquire"></div>
+
+<nav class="cf-crumbs" aria-label="Breadcrumb">
+  <div class="wrap"><a href="../">Glimmerfell</a><span class="sep" aria-hidden="true">/</span><span aria-current="page">Configurators</span></div>
+</nav>
+
+<header class="cf-hero">
+  <!-- TODO (optional): swap for a dedicated hero still if one is made -->
+  <img src="../assets/configurator-preview.jpg" alt="" fetchpriority="high">
+  <div class="wrap">
+    <span class="eyebrow">Product Configurator &amp; Virtual Showroom</span>
+    <h1>Don't ask them to imagine the finish.</h1>
+    <h2>Let your customers build their kitchen, bathroom or room from your range, in 3D, on your website.</h2>
+    <div class="rule"></div>
+    <div class="cf-ctas">
+      <a class="btn" href="#demo" data-cursor="Explore">Try the live demo</a>
+      <a class="cf-link" href="#enquire">Talk to us about your range</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="cf-demo" id="demo">
+    <div class="wrap">
+      <div class="cf-head" data-reveal>
+        <span class="eyebrow">Live demo</span>
+        <h2>Your range, in a room they can change.</h2>
+        <p>A furnished apartment with a kitchen, living room, bedroom and bathroom. Pick a look, change any surface, and watch the indicative total follow.</p>
+      </div>
+      <!-- click to load (D-004): the 3D app only downloads when asked for -->
+      <div class="cf-frame" id="cfFrame" data-cursor="Load demo" data-app="https://configurator.glimmerfell.com/" data-reveal>
+        <img src="../assets/configurator-preview-02.jpg" alt="Preview of the live product configurator: a furnished apartment with kitchen and living room" loading="lazy">
+        <button class="cf-load" id="cfLoad" type="button">Load the live demo</button>
+      </div>
+      <div class="cf-under">
+        <p class="cf-cap">This is what it looks like embedded on your website. Pick a look, change any surface, share the result.</p>
+        <a class="cf-full" id="cfFull" href="https://configurator.glimmerfell.com/" data-cursor="Explore">Open full screen</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cf-for" id="for">
+    <div class="cf-head" data-reveal>
+      <span class="eyebrow">Who it is for</span>
+      <h2>Built around the way your customers buy.</h2>
+    </div>
+    <div class="cf-cards">
+      <article class="cf-card" data-reveal data-cursor="Explore">
+        <span class="sq">&#9632;</span>
+        <h3>Kitchens and joinery</h3>
+        <p>Fronts, benchtops, splashbacks, hardware and appliances, all in one view.</p>
+        <div class="go"><a href="https://configurator.glimmerfell.com/?p=kitchen" data-room="?p=kitchen">Try the kitchen</a></div>
+      </article>
+      <article class="cf-card" data-reveal data-cursor="Explore">
+        <span class="sq">&#9632;</span>
+        <h3>Bathrooms</h3>
+        <p>Vanities, tapware, tiles and wall finishes, seen together.</p>
+        <div class="go"><a href="https://configurator.glimmerfell.com/?p=bathroom" data-room="?p=bathroom">Try the bathroom</a></div>
+      </article>
+      <article class="cf-card" data-reveal data-cursor="Explore">
+        <span class="sq">&#9632;</span>
+        <h3>Flooring and tiles</h3>
+        <p>Your floors under real furniture, in real light.</p>
+        <div class="go"><a href="https://configurator.glimmerfell.com/?p=flooring" data-room="?p=flooring">Try the flooring</a></div>
+      </article>
+      <article class="cf-card" data-reveal data-cursor="Explore">
+        <span class="sq">&#9632;</span>
+        <h3>Curtains and blinds</h3>
+        <p>Fabrics and styles in a finished room, not a swatch book.</p>
+        <div class="go"><a href="https://configurator.glimmerfell.com/?p=blinds" data-room="?p=blinds">Try the blinds</a></div>
+      </article>
+      <article class="cf-card" data-reveal data-cursor="Explore">
+        <span class="sq">&#9632;</span>
+        <h3>Furniture and beds</h3>
+        <p>Every fabric and finish combination, without stocking every one.</p>
+        <div class="go"><a href="https://configurator.glimmerfell.com/?p=living" data-room="?p=living">Try the living room</a><a class="alt" href="https://configurator.glimmerfell.com/?p=beds" data-room="?p=beds">Or the beds</a></div>
+      </article>
+      <article class="cf-card" data-reveal data-cursor="Explore">
+        <span class="sq">&#9632;</span>
+        <h3>Interior designers</h3>
+        <p>Present schemes clients can change themselves, live.</p>
+        <div class="go"><a href="https://configurator.glimmerfell.com/?look=contrast" data-room="?look=contrast">Try a scheme</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cf-ways" id="ways">
+    <div class="wrap">
+      <div class="cf-head" data-reveal>
+        <span class="eyebrow">Three ways to use it</span>
+        <h2>One configurator, wherever you sell.</h2>
+      </div>
+      <ul>
+        <li data-reveal><h3>On your website</h3><p>Embedded on your product pages. Customers explore your range at home, any time.</p></li>
+        <li data-reveal><h3>In your showroom</h3><p>On a big screen or tablet, and on a laptop for home visits.</p></li>
+        <li data-reveal><h3>In your sales conversations</h3><p>Every room becomes a link, a PDF and a short code. Customers quote the code, you know exactly what they want.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cf-process" id="process">
+    <div class="inner">
+      <div class="top" data-reveal>
+        <span class="eyebrow">The Process</span>
+        <h2>How It Works</h2>
+      </div>
+      <div class="cf-steps">
+        <div class="cf-step" data-reveal><div class="num">1</div><h3>Send us your range</h3><p>Product photos, specs, finishes, price list, and 3D or CAD files if you have them.</p></div>
+        <div class="cf-step" data-reveal><div class="num">2</div><h3>We build it in 3D</h3><p>Every product, material and option, true to your catalogue.</p></div>
+        <div class="cf-step" data-reveal><div class="num">3</div><h3>You go live</h3><p>On your site, in your showroom, or both. We host and maintain it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cf-cred" id="credentials">
+    <div class="inner">
+      <div class="label">Team production credits include</div>
+      <div class="cf-marquee">
+        <div class="track">
+          <div class="row"><span>Audi</span><i>◆</i><span>Porsche</span><i>◆</i><span>Toyota</span><i>◆</i><span>Avatar</span><i>◆</i><span>Wonder Woman</span><i>◆</i><span>Tomb Raider</span><i>◆</i></div>
+          <div class="row" aria-hidden="true"><span>Audi</span><i>◆</i><span>Porsche</span><i>◆</i><span>Toyota</span><i>◆</i><span>Avatar</span><i>◆</i><span>Wonder Woman</span><i>◆</i><span>Tomb Raider</span><i>◆</i></div>
+        </div>
+      </div>
+      <p class="line" data-reveal>The same production team behind automotive work for Audi, Porsche and Toyota, and visual effects for feature films.</p>
+      <p class="small">Credits reflect the combined production experience of the Glimmerfell team and are referenced for capability purposes. Brand and title names remain the property of their respective owners.</p>
+    </div>
+  </section>
+
+  <section id="enquire">
+    <div class="grid" data-reveal>
+      <div class="intro">
+        <span class="eyebrow">Your range in 3D</span>
+        <h2>Talk to us about your range</h2>
+        <div class="rule" style="margin-bottom: 24px;"></div>
+        <p>We'd be glad to show you what your products could look like in a configurator, built around your range and your customers.</p>
+        <p>Tell us a little about your business and we'll reply directly to arrange a time.</p>
+      </div>
+      <div class="box">
+        <div id="gfSent" hidden>
+          <span class="eyebrow" style="margin-bottom: 14px;">Message sent</span>
+          <h3 style="font-size: clamp(1.4rem, 2.6vw, 1.8rem); line-height: 1.3; margin: 0;">Thank you. We'll be in touch shortly.</h3>
+        </div>
+        <form id="gfForm" novalidate style="display: grid; gap: 22px; margin: 0;">
+          <div><label class="gf-label" for="gf-name">Your name</label>
+            <input class="gf-field" type="text" id="gf-name" autocomplete="name" maxlength="120" required></div>
+          <div><label class="gf-label" for="gf-email">Your email</label>
+            <input class="gf-field" type="email" id="gf-email" autocomplete="email" maxlength="200" required></div>
+          <div><label class="gf-label" for="gf-company">Company <span class="opt">(optional)</span></label>
+            <input class="gf-field" type="text" id="gf-company" autocomplete="organization" maxlength="200"></div>
+          <div><label class="gf-label" for="gf-category">Product category</label>
+            <select class="gf-field" id="gf-category">
+              <option value="">Choose one</option>
+              <option>Kitchens and joinery</option>
+              <option>Bathrooms</option>
+              <option>Flooring and tiles</option>
+              <option>Curtains and blinds</option>
+              <option>Furniture</option>
+              <option>Interior design</option>
+              <option>Other</option>
+            </select></div>
+          <div><label class="gf-label" for="gf-site">Your website <span class="opt">(optional)</span></label>
+            <input class="gf-field" type="text" id="gf-site" inputmode="url" autocomplete="url" maxlength="300" placeholder="www."></div>
+          <div><label class="gf-label" for="gf-message">About your range</label>
+            <textarea class="gf-field" id="gf-message" rows="5" maxlength="5000" required style="resize: vertical;"></textarea></div>
+          <div><label class="gf-label" for="gf-check">Spam check: <span id="gfPuzzle">what is 2 + 3?</span></label>
+            <input class="gf-field" type="text" id="gf-check" inputmode="numeric" autocomplete="off" maxlength="12" style="width: 8rem;"></div>
+          <!-- honeypot: people never see or fill this -->
+          <div aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden;">
+            <input type="text" id="gf-website" tabindex="-1" autocomplete="off"></div>
+          <p id="gfError" role="alert" hidden style="margin: 0; color: #b3412f; font-size: .9rem;"></p>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px;">
+            <button type="submit" id="gfSend" class="gf-send">SEND ENQUIRY</button>
+            <span style="color: var(--stone); font-size: .8rem; line-height: 1.5;">Screened for bots. We reply from our own address.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="gf-footer"
+     data-about="Glimmerfell builds interactive 3D product configurators and virtual showrooms that let customers see your range in a finished room before they buy. Built to feature-film and automotive production standards."
+     data-contact="Ready to show customers your range in 3D?"
+     data-enquire="#enquire"
+     data-tagline="Product Configurator · Virtual Showroom · Your range in 3D"></div>
+<script src="../projects/projects.js"></script>
+<script>
+(function () {
+  /* ── live demo: loads only on request (D-004); category cards open it at their deep link ── */
+  var frame = document.getElementById('cfFrame'), full = document.getElementById('cfFull');
+  var APP = frame.getAttribute('data-app');
+  // local testing only: ?app=http://localhost:5183/ shows a local build instead of the live app
+  var q = new URLSearchParams(location.search).get('app');
+  if (q && /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && /^http:\/\/(localhost|127\.0\.0\.1):\d+\/$/.test(q)) APP = q;
+  var iframe = null;
+
+  function load(room) {
+    var src = APP + (room || '');
+    full.href = src;
+    if (!iframe) {
+      iframe = document.createElement('iframe');
+      iframe.title = 'Product configurator';
+      iframe.setAttribute('allow', 'fullscreen; clipboard-write');
+      iframe.setAttribute('loading', 'lazy');
+      frame.appendChild(iframe);
+      frame.classList.add('is-live');
+      frame.removeAttribute('data-cursor');
+    }
+    iframe.src = src;
+  }
+  frame.addEventListener('click', function () { if (!iframe) load(''); });
+  frame.addEventListener('keydown', function (e) { if (!iframe && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); load(''); } });
+
+  /* the custom cursor ring stays outside the app: the app has its own pointer */
+  var ring = document.getElementById('gfRing');
+  frame.addEventListener('mouseenter', function () { if (iframe && ring) { ring.style.opacity = '0'; document.body.removeAttribute('data-gf-cursor'); } });
+  frame.addEventListener('mouseleave', function () { if (ring && ring.style.display === 'flex') { ring.style.opacity = '1'; document.body.setAttribute('data-gf-cursor', 'on'); } });
+
+  function openRoom(room) {
+    load(room);
+    var top = frame.getBoundingClientRect().top + (window.scrollY || 0) - 100;
+    window.scrollTo({ top: top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.cf-card'), function (card) {
+    card.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-room]') || card.querySelector('a[data-room]');
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;          // new tab: let the link open the full app
+      e.preventDefault();
+      openRoom(a.getAttribute('data-room'));
+    });
+  });
+
+  /* ── enquiry form: same delivery as the home page (Web3Forms), tagged as a configurator enquiry ── */
+  var ACCESS_KEY = '7458e248-6d51-40c4-8551-a245fe34dfd7';
+  var WORDS = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'];
+  var a = 1 + Math.floor(Math.random() * 6), b = 1 + Math.floor(Math.random() * 6);
+  var started = Date.now(), sending = false;
+  var $ = function (id) { return document.getElementById(id); };
+  var val = function (id) { return String(($(id) || {}).value || '').trim(); };
+  var form = $('gfForm'), err = $('gfError'), btn = $('gfSend');
+  if (!form) return;
+  $('gfPuzzle').textContent = 'what is ' + a + ' + ' + b + '?';
+  function fail(msg) { err.textContent = msg; err.hidden = false; }
+  function done() { form.hidden = true; $('gfSent').hidden = false; }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sending) return;
+    var name = val('gf-name'), email = val('gf-email'), company = val('gf-company'), message = val('gf-message');
+    var category = val('gf-category'), site = val('gf-site');
+    if (val('gf-website')) { done(); return; }
+    if (!name || !email || !message) { fail('Please fill in your name, email and a short message.'); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { fail('That email address doesn’t look right.'); return; }
+    if (Date.now() - started < 3000) { fail('That was quick. Take a moment and send again.'); return; }
+    var ans = val('gf-check').toLowerCase();
+    if (ans !== String(a + b) && ans !== WORDS[a + b]) { fail('Spam check didn’t match. Try the sum again.'); return; }
+
+    err.hidden = true; sending = true; btn.disabled = true; btn.textContent = 'SENDING…';
+    var status = 0;
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: ACCESS_KEY,
+        subject: 'glimmerfell.com: configurator enquiry from ' + name + (company ? ' (' + company + ')' : ''),
+        from_name: 'glimmerfell.com',
+        enquiry_type: 'Configurator enquiry',
+        name: name,
+        email: email,
+        company: company || '-',
+        category: category || '-',
+        website: site || '-',
+        message: message
+      })
+    }).then(function (r) {
+      status = r.status;
+      return r.json().catch(function () { return {}; });
+    }).then(function (res) {
+      if (status < 200 || status > 299 || !res.success) throw new Error('HTTP ' + status + ' ' + (res.message || ''));
+      done();
+    }).catch(function (error) {
+      console.error('Contact form: delivery failed', error);
+      sending = false; btn.disabled = false; btn.textContent = 'SEND ENQUIRY';
+      fail(status === 429
+        ? 'Too many messages right now. Please try again in a few minutes.'
+        : 'Couldn’t send just now. Check your connection and try again.');
+    });
+  });
+
+  /* any link to the form: put the cursor in the first field once it has scrolled there */
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href="#enquire"], a[href$="/configurators/#enquire"]');
+    if (link && !form.hidden) setTimeout(function () { $('gf-name').focus({ preventScroll: true }); }, 700);
+  });
+})();
+</script>
+</body>
+</html>
